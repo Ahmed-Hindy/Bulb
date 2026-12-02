@@ -42,9 +42,9 @@ To install Bulb, download the installer from [Releases](https://github.com/Pintu
 
 ## CI releases
 
-Push a tag such as `ci-v0.9.5` to the fork to publish a GitHub prerelease. The tag version must match the application's product version. The workflow runs the tests and verifies the build attestation before attaching the x64 installer and `SHA256SUMS.txt` to the release.
+Push a new version tag such as `v0.9.6` to publish a GitHub prerelease. The tag version must match the application's product version. The workflow runs the tests and verifies the build attestation before attaching the x64 installer and `SHA256SUMS.txt` to the release.
 
-Verify a downloaded installer with `gh attestation verify BulbSetup-0.9.5-x64-ci.exe --repo Ahmed-Hindy/Bulb`.
+Verify a downloaded installer with `gh attestation verify BulbSetup-0.9.6-x64-ci.exe --repo Pintu7/Bulb`.
 
 ## License
 
